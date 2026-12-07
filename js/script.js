@@ -90,7 +90,7 @@ if ("IntersectionObserver" in window) {
 // ===== Contact form validation =====
 const form = document.getElementById("contactForm");
 const statusEl = document.getElementById("formStatus");
-const CONTACT_EMAIL = "your.email@example.com"; // change to your real email
+const CONTACT_EMAIL = "mattjoshuaquiawan@gmail.com"; // change to your real email
 
 function showError(id, message) {
   const input = document.getElementById(id);

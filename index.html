@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Matt Joshua Quiawan, BSIT student at Caraga State University: web projects, skills, and contact details.">
+  <title>Matt Joshua Quiawan | Portfolio</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">MJ<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode">
+            <span id="themeIcon" aria-hidden="true">🌙</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HOME -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-photo">
+          <div class="avatar" role="img" aria-label="Avatar with the initials MJ">MJ</div>
+        </div>
+        <div class="hero-text">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>Matt Joshua Quiawan</h1>
+          <p class="role">BSIT Student &amp; Aspiring Web Developer</p>
+          <p class="lead">I build responsive websites and backend systems, and I enjoy turning school projects into things people can actually use.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View My Projects</a>
+            <a class="btn btn-outline" href="#contact">Contact Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>I'm a BSIT student at Caraga State University in Butuan City. I'm learning how websites and systems are designed, built, and deployed, from the page layout all the way to the database behind it.</p>
+            <p>So far I've built a Nuxt and Tailwind profile site, worked on the backend of BIYAHEGO, a Butuan City transportation system, and written SQL functions for a campus marketplace database.</p>
+            <p>I like working in a team, writing clear documentation, and learning tools that make a project easier to manage.</p>
+          </div>
+          <ul class="facts" aria-label="Quick facts">
+            <li><strong>School</strong><span>Caraga State University</span></li>
+            <li><strong>Program</strong><span>BS Information Technology</span></li>
+            <li><strong>Location</strong><span>Butuan City, Philippines</span></li>
+            <li><strong>Focus</strong><span>Web development &amp; backend</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-img" aria-hidden="true">🚌</div>
+            <div class="card-body">
+              <h3>BIYAHEGO</h3>
+              <p>A Butuan City transportation system. I worked on the backend with a partner: REST API, authentication, and database.</p>
+              <ul class="tags"><li>NestJS</li><li>Prisma</li><li>MySQL</li><li>JWT</li></ul>
+              <a class="card-link" href="https://github.com/mjquiawan-10?tab=repositories" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-img" aria-hidden="true">🧩</div>
+            <div class="card-body">
+              <h3>Reusable Components Site</h3>
+              <p>A student information website built from reusable Nuxt components, styled with Tailwind CSS.</p>
+              <ul class="tags"><li>Nuxt</li><li>Vue</li><li>Tailwind CSS</li></ul>
+              <a class="card-link" href="https://github.com/mjquiawan-10?tab=repositories" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-img" aria-hidden="true">🛒</div>
+            <div class="card-body">
+              <h3>CampusMart Database</h3>
+              <p>A MySQL database for a campus marketplace, with custom functions integrated into queries.</p>
+              <ul class="tags"><li>MySQL</li><li>SQL Functions</li></ul>
+              <a class="card-link" href="https://github.com/mjquiawan-10?tab=repositories" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills">
+          <div class="skill">
+            <div class="skill-head"><span>HTML &amp; CSS</span><span>85%</span></div>
+            <div class="bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="HTML and CSS"><div class="fill" data-level="85"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>JavaScript</span><span>70%</span></div>
+            <div class="bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript"><div class="fill" data-level="70"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>Nuxt / Vue &amp; Tailwind CSS</span><span>70%</span></div>
+            <div class="bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="Nuxt, Vue and Tailwind CSS"><div class="fill" data-level="70"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>NestJS &amp; Prisma</span><span>65%</span></div>
+            <div class="bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" aria-label="NestJS and Prisma"><div class="fill" data-level="65"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>MySQL</span><span>75%</span></div>
+            <div class="bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="MySQL"><div class="fill" data-level="75"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>Git &amp; GitHub</span><span>70%</span></div>
+            <div class="bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="Git and GitHub"><div class="fill" data-level="70"></div></div>
+          </div>
+        </div>
+        <ul class="tools" aria-label="Tools I use">
+          <li>VS Code</li><li>Git</li><li>GitHub</li><li>Vercel</li><li>Chrome DevTools</li><li>Swagger</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section alt">
+      <div class="container contact-grid">
+        <div>
+          <h2 class="section-title">Contact</h2>
+          <p>Have a project, an OJT opportunity, or a question? Send me a message and I'll get back to you.</p>
+          <ul class="contact-list">
+            <li><strong>Email</strong> <a href="mailto:mattjoshuaquiawan@gmail.com">mattjoshuaquiawan@gmail.com</a></li>
+            <li><strong>GitHub</strong> <a href="https://github.com/mjquiawan-10" target="_blank" rel="noopener noreferrer">github.com/mjquiawan-10</a></li>
+            <li><strong>Location</strong> Butuan City, Philippines</li>
+          </ul>
+        </div>
+        <form id="contactForm" class="form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+            <small class="error" id="nameError" role="alert"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+            <small class="error" id="emailError" role="alert"></small>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <small class="error" id="messageError" role="alert"></small>
+          </div>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Matt Joshua Quiawan. Built with HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

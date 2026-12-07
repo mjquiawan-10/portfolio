@@ -2,7 +2,7 @@
 
 A responsive personal portfolio built for IT110 (Web Systems and Technologies) using plain HTML, CSS, and JavaScript.
 
-**Live site:** https://YOUR-SITE.vercel.app
+**Live site:** https://mjquiawan-portfolio.vercel.app
 
 ## Sections
 - Home
